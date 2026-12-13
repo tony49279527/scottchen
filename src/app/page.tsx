@@ -11,7 +11,7 @@ import { buildInquiryHref } from "@/lib/inquiryContext";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Abrasive Supplier for OEM & Wholesale Buyers | SCOTTCHEN",
-  description: "OEM & wholesale abrasive supplier for sanding, buffing and cutting consumables — spec sheets, MOQ and private label by SKU.",
+  description: "OEM & wholesale abrasive supplier for sanding, buffing and cutting consumables — buffing wheels, sanding discs and cutting wheels for tool brands and distributors.",
   path: "/",
 });
 
